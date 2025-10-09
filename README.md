@@ -1,4 +1,4 @@
-# Raspberry Pi Honeypot Security Project
+# Raspberry Pi Honeypot - Headless Setup
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/Platform-Raspberry%20Pi-red.svg)](https://www.raspberrypi.org/)
